@@ -3,11 +3,11 @@
 
 <head>
   <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8dQ2WBTUEimb1Jj5RGrPb88UFhV+DK3nJenKhGh4dKA=' 'sha256-q79yR7E6mi0c+Ss+cjlBvLo8Lwd/XDhRorlmUQpuigI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' https://*.supabase.co https://api.sumit.co.il https://calc-573424770863.me-west1.run.app; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8dQ2WBTUEimb1Jj5RGrPb88UFhV+DK3nJenKhGh4dKA=' 'sha256-ZVas4e3eFvp9A/j06xWXXH4TV4lcjCxclrVfXpUdKqU='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' https://*.supabase.co https://api.sumit.co.il https://calc-573424770863.me-west1.run.app; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <!-- the personal link carries the access token: never leak it through a Referer header (also set at runtime by useNoReferrer) -->
   <meta name="referrer" content="no-referrer" />
   <link rel="icon" type="image/png" href="/assets/crown-logo-Cc-fs-SU.png" />
-  <link rel="apple-touch-icon" href="/logo-512.png" />
+  <link rel="apple-touch-icon" href="/logo-512.png?v=2" />
   <script>
     (function () {
       var redirect = sessionStorage.redirect;
@@ -41,7 +41,8 @@
   <meta property="og:title" content="הצטרפות לתכנית החיסכון לנישואי הילדים | בחכמה" />
   <meta property="og:description"
     content="טופס הצטרפות דיגיטלי לתכנית החיסכון לנישואי הילדים של בחכמה – חיסכון חכם לעתיד, משיאים בכבוד." />
-  <meta property="og:image" content="https://bechochma.co.il/og-image.png" />
+  <!-- bump ?v= whenever the image file changes: WhatsApp / Facebook cache it by URL -->
+  <meta property="og:image" content="https://bechochma.co.il/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="בחכמה – משיאים בחכמה" />
@@ -57,7 +58,7 @@
           "@id": "https://bechochma.co.il/#org",
           "name": "בחכמה",
           "url": "https://bechochma.co.il/",
-          "logo": "https://bechochma.co.il/logo-512.png",
+          "logo": "https://bechochma.co.il/logo-512.png?v=2",
           "slogan": "משיאים בחכמה"
         },
         {
@@ -82,7 +83,7 @@
       ]
     }
   </script>
-  <script type="module" crossorigin src="/assets/index-C3T3QEeF.js"></script>
+  <script type="module" crossorigin src="/assets/index-Cczgu6oy.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-DndzFCDE.css">
 </head>
 
