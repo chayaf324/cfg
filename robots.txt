@@ -4,6 +4,8 @@ Allow: /
 # /enrollment opens a NEW registration on every visit and moves on to a personal link that carries an access token:
 # never crawl any of it (a crawler that renders the page could open registrations)
 Disallow: /enrollment
+# a plan a manager sent to a customer: a private link (random id), never crawl it
+Disallow: /plan/
 # staff screens
 Disallow: /manager
 Disallow: /admin
